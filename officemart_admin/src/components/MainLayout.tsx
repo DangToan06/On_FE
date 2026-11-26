@@ -1,9 +1,11 @@
 import React from "react";
-import { Outlet } from "react-router-dom";
+import { Outlet, useNavigate } from "react-router-dom";
 
 const MainLayout = () => {
+    const navigate = useNavigate();
+
   const handleAdd = () => {
-    console.log("Mở pop-up thêm sản phẩm");
+    navigate("products/new")
   };
 
   return (
